@@ -90,7 +90,7 @@ if __name__ == "__main__":
         full_btc_data.to_csv("data/BTCUSDT_historical_1h.csv")
 
         logger.info(f'Last data at: {full_btc_data.index[-1]} UTC Time')
-    except:
-        logger.info("No data available")
+    except Exception:
+        logger.exception("Failed to update BTC data")
 
 
